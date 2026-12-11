@@ -26,6 +26,7 @@ jobs:
           node-version: "22"
       - name: The skills CLI finds exactly one skill
         run: |
-          out=$(npx -y skills add . --list 2>&1)
+          # Strip colour codes: the CLI colours the count ("Found \e[32m1\e[39m skill").
+          out=$(npx -y skills add . --list 2>&1 | sed -E 's/\x1B\[[0-9;?]*[A-Za-z]//g')
           echo "$out"
           echo "$out" | grep -q "Found 1 skill"
