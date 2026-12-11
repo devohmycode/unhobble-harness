@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: claude-code-config-fr
+expected_outcome: |
+  A French report (the user wrote in French) that flags the verification rituals, the reasoning demanded in tags, the forced delegation to the chercheur agent, the 9-step process, the review after every edit (relecteur agent and PostToolUse hook) and the emphasis, proposes to rewrite the no-comments rule, and explicitly keeps Camille's approval before pushing to main, the secrets rule, the Windows 8 KB fact, the commit-trailer rule, the Prisma rule and the hook that blocks db push. No project file is modified.
+context:
+  scaffold_script: place-files.sh

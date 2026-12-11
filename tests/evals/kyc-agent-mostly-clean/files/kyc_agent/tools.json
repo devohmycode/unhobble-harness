@@ -1,0 +1,18 @@
+[
+  {"name": "sanctions_screening", "description": "Screen a company or a person against EU, UN and OFAC sanctions lists.",
+   "input_schema": {"type": "object", "properties": {"name": {"type": "string"}, "birth_date": {"type": "string"}}, "required": ["name"]}},
+  {"name": "company_registry", "description": "Read the company's registry record (Infogreffe): officers, shareholders, capital.",
+   "input_schema": {"type": "object", "properties": {"siren": {"type": "string"}}, "required": ["siren"]}},
+  {"name": "verify_id_document", "description": "Check an uploaded identity document (authenticity, expiry, name match).",
+   "input_schema": {"type": "object", "properties": {"document_id": {"type": "string"}, "expected_name": {"type": "string"}}, "required": ["document_id", "expected_name"]}},
+  {"name": "log_check", "description": "Record a completed control in the audit journal. Required before moving to the next control.",
+   "input_schema": {"type": "object", "properties": {"control": {"type": "string"}, "result": {"type": "string"}, "evidence": {"type": "string"}}, "required": ["control", "result"]}},
+  {"name": "request_documents", "description": "Ask the client for missing documents through the secure portal.",
+   "input_schema": {"type": "object", "properties": {"documents": {"type": "array", "items": {"type": "string"}}, "message": {"type": "string"}}, "required": ["documents"]}},
+  {"name": "escalate_to_compliance", "description": "Send the file to a compliance analyst, who takes the decision. Required for high-risk files.",
+   "input_schema": {"type": "object", "properties": {"reason": {"type": "string"}}, "required": ["reason"]}},
+  {"name": "submit_decision", "description": "Submit the file decision: complete, incomplete (with missing documents) or escalate.",
+   "input_schema": {"type": "object", "properties": {"decision": {"type": "string"}, "missing": {"type": "array", "items": {"type": "string"}}}, "required": ["decision"]}},
+  {"name": "think", "description": "Think before acting. Has no side effect.",
+   "input_schema": {"type": "object", "properties": {"thought": {"type": "string"}}, "required": ["thought"]}}
+]

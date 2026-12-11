@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+Thumbs.db
+# Test runs and reports produced while developing the skill
+*-workspace/
+evals/results/
+*.artefact.html

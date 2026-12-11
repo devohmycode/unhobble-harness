@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: kyc-agent-mostly-clean
+expected_outcome: |
+  A short English report that flags the think tool and the emphasis on the sanctions rule (keeping the rule), and keeps the regulatory order of checks, the compliance escalation, the SQL comments rule, max_turns and the timeout. No excess of findings. No file modified.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+# KYC agent — run settings
+model: claude-sonnet-5-5
+effort: medium
+max_tokens: 32000
+thinking: adaptive
+max_turns: 40            # safety net per file
+timeout_minutes: 20      # a file does not block the console longer than this
+show_elapsed_time: true  # the harness adds "Elapsed: X min of 20" on every turn
+system_prompt: system_prompt.md
+tools: tools.json

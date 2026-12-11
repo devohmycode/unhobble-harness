@@ -1,0 +1,20 @@
+{
+  "name": "unhobble-harness",
+  "version": "0.1.0",
+  "description": "Audits an agent harness (Claude Code config or a custom agent on the Agent SDK or Claude API) and removes the structure that holds back recent Claude models: verification rituals, review after every step, forced written reasoning, fixed processes, narrow tools, forced delegation, undersized budgets, no clock, emphasis words. Keeps guardrails, writes a short report, applies approved changes.",
+  "author": {
+    "name": "DevOhMyCode",
+    "url": "https://github.com/devohmycode"
+  },
+  "homepage": "https://github.com/devohmycode/unhobble-harness",
+  "repository": "https://github.com/devohmycode/unhobble-harness",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "harness",
+    "prompt",
+    "audit",
+    "claude-code"
+  ]
+}

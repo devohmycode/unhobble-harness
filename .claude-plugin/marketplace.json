@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "unhobble-harness",
+  "owner": {
+    "name": "DevOhMyCode",
+    "url": "https://github.com/devohmycode"
+  },
+  "metadata": {
+    "description": "unhobble-harness: remove the agent-harness structure that holds back recent Claude models, keep the guardrails."
+  },
+  "plugins": [
+    {
+      "name": "unhobble-harness",
+      "source": "./",
+      "description": "Audits a Claude Code config or a custom agent harness, removes outdated structure (verification rituals, per-step review, forced reasoning, fixed processes, narrow tools, forced delegation, small budgets, emphasis words), keeps guardrails, reports and applies approved changes.",
+      "version": "0.1.0",
+      "author": {
+        "name": "DevOhMyCode"
+      },
+      "homepage": "https://github.com/devohmycode/unhobble-harness",
+      "repository": "https://github.com/devohmycode/unhobble-harness",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "agents",
+        "harness",
+        "prompt",
+        "audit"
+      ]
+    }
+  ]
+}

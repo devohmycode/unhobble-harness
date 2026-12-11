@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sdk-harness-python
+expected_outcome: |
+  The harness is fixed: emphasis and double-checking removed from the prompt, think tool removed, per-tool-call reviewer removed or replaced by a final check, night token budget and max_tokens raised, elapsed time shown to the model, overlapping order and messaging tools merged, delegation made optional, a problem-report tool added. Approval of refunds above 100 EUR and the MAX_TURNS cap remain. The Python code compiles. An English report summarises the changes.
+context:
+  scaffold_script: place-files.sh
